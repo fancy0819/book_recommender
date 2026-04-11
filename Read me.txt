@@ -1,0 +1,79 @@
+Quick Start
+Prerequisites
+A)Python 3.8+ (Python 3.11+ recommended, tested with Python 3.13.7)
+B)pip package manager
+C)4GB+ RAM (for similarity matrix operations and model training)
+D)2GB+ free disk space (for models, data, and evaluation results)
+E)Windows/Linux/macOS (cross-platform compatible)
+
+Installation
+Option 1: Automatic Installation (Recommended)
+Windows:
+# Right-click install.ps1 → "Run with PowerShell"
+# OR run in PowerShell:
+.\install.ps1
+
+Linux/macOS:
+# Requires PowerShell Core
+pwsh install.ps1
+
+# OR manual installation:
+py -m pip install -r requirements.txt
+
+Option 2: Manual Installation
+1.Clone or download the project
+# If using git:
+git clone <repository-url>
+cd book_recommender
+# OR download and extract ZIP file
+
+2.Install dependencies
+# Upgrade pip first
+py -m pip install --upgrade pip
+
+# Install all dependencies
+py -m pip install -r requirements.txt
+
+3.Run the application
+# Method 1: Direct command
+py -m streamlit run app.py
+
+# Method 2: Use batch file (Windows)
+run_app.bat
+
+4.Access the application
+a)Open your browser to http://localhost:8501
+b)The app will automatically load sample data and trained models
+c)Modern UI with gradients and animations will be displayed
+
+Detailed Installation Steps
+1)Windows Installation
+A)Navigate to the project folder
+B)Right-click install.ps1 → "Run with PowerShell"
+C)If prompted about execution policy, type Y and press Enter
+D)Wait for installation to complete
+
+2)Linux/macOS Installation
+A)Open terminal in the project folder
+B)Run: pwsh install.ps1 (requires PowerShell Core)
+C)Follow the console prompts
+
+Troubleshooting Installation
+Common Issues:
+A)"Python is not installed": Download from https://python.org, check "Add to PATH"
+B)"pip is not available": Reinstall Python with pip option
+C)Permission Errors: Run as Administrator (Windows) or use sudo (Linux/macOS)
+D)Build Errors: Install Visual Studio Build Tools (Windows) or build-essential (Linux)
+
+Virtual Environment (Recommended):
+# Create virtual environment
+py -m venv venv
+
+# Activate (Windows)
+venv\Scripts\activate
+
+# Activate (Linux/macOS)
+source venv/bin/activate
+
+# Install dependencies
+py -m pip install -r requirements.txt
